@@ -7,6 +7,7 @@ import NotFound from "../pages/NotFound";
 import Products from "../pages/Products";
 import Categories from "../pages/Categories";
 import ProductDetails from "@/pages/ProductDetails";
+import Cart from "../pages/Cart";
 
 function AppRoutes() {
   return (
@@ -27,6 +28,8 @@ function AppRoutes() {
         <Route path="/products" element={<Products/>} />
          
         <Route path="/products/:id" element={<ProductDetails />} />
+
+        <Route path="/cart" element={<Cart />} />
       </Routes>
     </BrowserRouter>
   );
